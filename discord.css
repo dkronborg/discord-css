@@ -192,11 +192,6 @@
   display: none;
 }
 
-.children__9293f [aria-label="Minimize"],
-.children__9293f [aria-label="Close"]{
-  display: none !important;
-}
-
 /*  Dragable titlebar  */
 
 .children__9293f {
